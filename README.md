@@ -4,7 +4,7 @@
 
 ### **"주의를 기울인다" 고 말하는 것** 과,
 
-$$\text{Salience}(x)=\sum_f w_f\,\big|F_f(x)-\bar F_f\big|,\qquad C \approx 4 \pm 1 \text{ chunks},\qquad \Delta d' = d'_{\text{att}} - d'_{\text{unatt}} > 0$$
+$$\text{Salience}(x)=\sum_f w_f \big|F_f(x)-\bar F_f\big|,\qquad C \approx 4 \pm 1 \text{ chunks},\qquad \Delta d' = d'_{\text{att}} - d'_{\text{unatt}} \gt 0$$
 
 ### 주의가 **단일 자원이 아니라 서로 독립적으로 작동하는 여러 시스템** 임을 — 공간·특징·객체·시간 기반 주의가 각각 다른 신경 기반을 가짐을 — 아는 것은 **다르다.**
 
@@ -12,27 +12,27 @@ $$\text{Salience}(x)=\sum_f w_f\,\big|F_f(x)-\bar F_f\big|,\qquad C \approx 4 \p
 
 > *"작업기억 용량은 7±2 이다" 라고 **외우는 것** 과,*
 >
-> $$\text{Miller}(1956):\, 7\pm2 \text{ 항목} \;\;\longrightarrow\;\; \text{Cowan}(2001):\, 4\pm1 \text{ 청크}$$
+> $$\text{Miller}(1956): 7\pm2 \text{ 항목} \quad\longrightarrow\quad \text{Cowan}(2001): 4\pm1 \text{ 청크}$$
 >
-> *7±2 가 **의미 있는 덩어리(chunk)의 수** 이지 원자적 항목의 수가 아니며, 코완의 수정치가 왜 4±1 에 가깝고 용량 한계가 왜 *계산적* 이유를 갖는지를 아는 것은 다르다.*
+> *7±2 가 **의미 있는 덩어리(chunk)의 수** 이지 원자적 항목의 수가 아니며, 코완의 수정치가 왜 4±1 에 가깝고 용량 한계가 왜 **계산적** 이유를 갖는지를 아는 것은 다르다.*
 >
 > *"부주의 맹시" 를 "집중하면 다른 걸 못 본다" 로 **아는 것** 과,*
 >
-> $$\text{보이지 않는 고릴라} \;\Rightarrow\; \text{부주의 맹시} \ne \text{주의 결여}, \quad = \text{표상의 실패}$$
+> $$\text{보이지 않는 고릴라} \quad\Rightarrow\quad \text{부주의 맹시} \ne \text{주의 결여}, \quad = \text{표상의 실패}$$
 >
-> *Simons–Chabris 의 고릴라가 어떤 신경 메커니즘으로 설명되고, 부주의 맹시가 왜 주의 *결여* 가 아니라 *표상* 의 실패이며, 그것이 의식–주의 관계에 무엇을 시사하는지를 추적하는 것은 다르다.*
+> *Simons–Chabris 의 고릴라가 어떤 신경 메커니즘으로 설명되고, 부주의 맹시가 왜 주의 **결여** 가 아니라 **표상** 의 실패이며, 그것이 의식–주의 관계에 무엇을 시사하는지를 추적하는 것은 다르다.*
 >
 > *"멀티태스킹은 노력의 문제다" 라고 **믿는 것** 과,*
 >
-> $$\text{중앙 병목}:\;\; \text{처리 용량} < \text{감각 입력} \;\Rightarrow\; \text{선택은 필수, 병렬은 환상}$$
+> $$\text{중앙 병목}:\quad \text{처리 용량} \lt \text{감각 입력} \quad\Rightarrow\quad \text{선택은 필수, 병렬은 환상}$$
 >
-> *다중과제가 왜 *원리적으로* 불가능에 가까운지 — 처리 용량이 감각 입력보다 작다는 병목의 계산적 이유를 아는 것은 다르다.*
+> *다중과제가 왜 **원리적으로** 불가능에 가까운지 — 처리 용량이 감각 입력보다 작다는 병목의 계산적 이유를 아는 것은 다르다.*
 >
 > *"주의가 의식을 만든다" 로 **뭉뚱그리는 것** 과,*
 >
-> $$\text{주의} \;O,\;\text{의식}\;X \quad \big| \quad \text{주의}\;X,\;\text{의식}\;O \qquad (\text{Koch \& Tsuchiya } 2007)$$
+> $$\text{주의}\ O,\ \text{의식}\ X \quad\big|\quad \text{주의}\ X,\ \text{의식}\ O \qquad (\text{Koch and Tsuchiya 2007})$$
 >
-> *주의와 의식이 *해리* 되는 사례들 — 의식 없는 주의 포획과 주의 없는 풍부한 경험 — 을 정직하게 다루고, 둘이 겹치지만 같지 않음을 아는 것은 다르다.*
+> *주의와 의식이 **해리** 되는 사례들 — 의식 없는 주의 포획과 주의 없는 풍부한 경험 — 을 정직하게 다루고, 둘이 겹치지만 같지 않음을 아는 것은 다르다.*
 
 <br/>
 
