@@ -1,0 +1,177 @@
+# =============================================================================
+# Attention & Working Memory Distilled — .gitignore  (Psyche L2)
+# =============================================================================
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Distribution / Packaging
+.Python
+build/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+MANIFEST
+sdist/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ── Jupyter Notebook ─────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ── NumPy / SciPy cache ──────────────────────────────────────────────────────
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+
+# ── 주의·작업기억 실험 산출물 ────────────────────────────────────────────────
+# 현저성 맵, 주의 깜박임(AB), 작업기억 용량·청킹, SDT 주의 분석의 직렬화 결과
+salience_runs/         # 현저성 지도 계산
+attentional_blink/     # RSVP·T1–T2 탐지율
+wm_capacity_runs/      # 작업기억 용량·청킹 시뮬레이션
+sdt_fits/              # 주의 d'·criterion 추정
+search_runs/           # 시각 검색·복귀 억제(IOR)
+*.trials
+
+# ── Experiment outputs ───────────────────────────────────────────────────────
+# 생성된 그림 (각 챕터)
+# Ch1: 병목 도식 · 주의 종류 분류 · 전두–두정 네트워크
+# Ch2: 스포트라이트·줌렌즈 · 반측 무시 · 편향 경쟁 이득 곡선 · 분할 주의
+# Ch3: 고릴라 과제 부하 · V1/IT 처리 깊이 · 변화 맹시 곡선
+# Ch4: 7±2 vs 4±1 청킹 · 용량–간섭 곡선 · Baddeley 모형 · PFC 지속 발화
+# Ch5: 현저성 맵 · IOR 시간 곡선 · AB U자 곡선 · PRP · 정서 포획
+# Ch6: 주의–의식 2×2 해리 · 전역 작업공간 점화
+# Ch7: 현저성 시뮬레이션 · WM 용량 · AB 모델 · SDT d'/c 분리
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.gif
+*.mp4
+
+# 결과 / 로그
+results/
+outputs/
+logs/
+runs/
+*.log
+*.csv
+*.tsv
+
+# ── 매개변수 sweep ───────────────────────────────────────────────────────────
+# 자극 강도 sweep · 청크 크기 sweep · lag sweep · criterion sweep
+sweeps/
+param_studies/
+*.db
+*.sqlite
+*.sqlite3
+
+# ── 대규모 시뮬레이션 cache ──────────────────────────────────────────────────
+sim_cache/
+ensemble_cache/
+batch_results/
+
+# ── IDE / Editor ─────────────────────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+
+# ── Documentation build ──────────────────────────────────────────────────────
+docs/_build/
+docs/generated/
+site/
+.mkdocs_cache/
+
+# ── LaTeX / 수식 PDF 빌드 ────────────────────────────────────────────────────
+# 일부 문서가 .tex 로 분석·유도 수식 export 하는 경우 대비
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.out
+*.bbl
+*.blg
+*.dvi
+*.lof
+*.lot
+
+# ── Secrets / Credentials ────────────────────────────────────────────────────
+.env.local
+.env.*.local
+secrets.py
+credentials.json
+*.pem
+*.key
+
+# ── Test / lint cache ────────────────────────────────────────────────────────
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ── 데이터 (참조 데이터 보존, 원자료는 제외) ─────────────────────────────────
+# 주의: 피험자 반응·EEG 등 행동/생리 데이터는 IRB·개인정보 정책에 따라 커밋 금지
+data/
+datasets/
+raw/
+processed/
+subjects/
+!data/.gitkeep
